@@ -1,0 +1,11 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}2 Factor register{% endblock %}
+
+{% block body %}
+    <h1>Two factor register</h1>
+    <p>Scan this QR code with your auth app.</p>
+    <img src="{{ QRURI }}" alt="qr-code">
+    {{ form_start(form) }}
+    {{ form_end(form) }}
+{% endblock %}
